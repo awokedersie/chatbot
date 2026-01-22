@@ -1,0 +1,139 @@
+{
+  "departments": {
+    "Computer Science": {
+      "years": {
+        "Year 1": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 2": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 3": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 4": {
+          "semesters": {
+            "I": []
+          }
+        }
+      }
+    },
+    "Software Engineering": {
+      "years": {
+        "Year 1": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 2": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 3": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 4": {
+          "semesters": {
+            "I": []
+          }
+        }
+      }
+    },
+    "Information Technology": {
+      "years": {
+        "Year 1": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 2": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 3": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 4": {
+          "semesters": {
+            "I": [
+              {
+                "code": "cs002",
+                "name": "Artifitial Intelligence",
+                "credit_hours": 5,
+                "instructor": "Helen"
+              }
+            ],
+            "II": [
+              {
+                "code": "cs002",
+                "name": "C#",
+                "credit_hours": 5,
+                "instructor": "who are you"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "Information System": {
+      "years": {
+        "Year 1": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 2": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 3": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 4": {
+          "semesters": {
+            "I": []
+          }
+        }
+      }
+    },
+    "Data Science": {
+      "years": {
+        "Year 1": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 2": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 3": {
+          "semesters": {
+            "I": []
+          }
+        },
+        "Year 4": {
+          "semesters": {
+            "I": []
+          }
+        }
+      }
+    }
+  }
+}

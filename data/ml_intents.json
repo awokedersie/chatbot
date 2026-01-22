@@ -1,0 +1,716 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "is anyone there?",
+        "hello bot",
+        "hi chatbot",
+        "morning",
+        "afternoon",
+        "hey there"
+      ],
+      "responses": [
+        "Hello! I am the University Chatbot. How can I help you today?",
+        "Hi! I can help you with student info."
+      ]
+    },
+    {
+      "tag": "farewell",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "end chat",
+        "quit",
+        "stop",
+        "bye bye",
+        "have a nice day"
+      ],
+      "responses": [
+        "Goodbye!",
+        "Have a great day!",
+        "Study hard!"
+      ]
+    },
+    {
+      "tag": "university_rules",
+      "patterns": [
+        "university rules",
+        "general rules",
+        "student conduct",
+        "what are the rules",
+        "regulations of the university",
+        "campus code",
+        "student policies",
+        "university law",
+        "official rules",
+        "academic regulations",
+        "what are student obligations",
+        "university guidelines",
+        "how to behave on campus",
+        "disciplinary rules",
+        "institutional rules"
+      ],
+      "responses": [
+        "University Rules: 1. Carry Student ID at all times. 2. Dress code is mandatory in offices. 3. No smoking or alcohol on campus. 4. Respect all staff and students. \n\n\ud83d\udcde Administration Contacts: Registrar & Student Services Office \u2014 available during working hours."
+      ]
+    },
+    {
+      "tag": "library_rules",
+      "patterns": [
+        "library rules",
+        "library conduct",
+        "borrowing books",
+        "library policy",
+        "rules in the library",
+        "can i eat in the library",
+        "quiet in library",
+        "library regulations",
+        "borrowing rules"
+      ],
+      "responses": [
+        "Library Rules: 1. Absolute silence. 2. No food/drinks. 3. Return books within 14 days. 4. Do not hide books."
+      ]
+    },
+    {
+      "tag": "dormitory_rules",
+      "patterns": [
+        "dorm rules",
+        "hostel rules",
+        "hostel regulation",
+        "living in dorms",
+        "dormitory policy",
+        "dorm rules for students",
+        "can i have guests in dorm",
+        "dormitory conduct",
+        "hostel guidelines"
+      ],
+      "responses": [
+        "Dorm Rules: 1. Curfew at 10:00 PM. 2. No cooking in rooms. 3. Respect quiet hours. 4. Clean your rooms daily."
+      ]
+    },
+    {
+      "tag": "cafeteria_rules",
+      "patterns": [
+        "cafeteria rules",
+        "cafe etiquette",
+        "meal regulations",
+        "eating hall rules",
+        "cafe rules",
+        "cafeteria policy",
+        "meal card rules",
+        "dining area conduct",
+        "how to act in cafe"
+      ],
+      "responses": [
+        "Cafe Rules: 1. No taking utensils out. 2. Show meal card. 3. Queue properly. 4. Clean your table after use."
+      ]
+    },
+    {
+      "tag": "gpa_calculation_rules",
+      "patterns": [
+        "how to calculate gpa",
+        "gpa calculation rule",
+        "gpa formula",
+        "gpa math",
+        "how is my gpa figured out",
+        "method of gpa calculation",
+        "grading points",
+        "calculate my cumulative gpa",
+        "gpa logic"
+      ],
+      "responses": [
+        "Calculation: (Grade points * Credits) / Total Credits. A=4 (90+), B=3 (80+), C=2 (70+), D=1 (60+), F=0."
+      ]
+    },
+    {
+      "tag": "attendance_rules",
+      "patterns": [
+        "attendance rule",
+        "minimum attendance",
+        "75% attendance",
+        "80% attendance",
+        "class attendance policy",
+        "missing lectures",
+        "attendance requirements",
+        "do i have to go to class",
+        "lecture attendance"
+      ],
+      "responses": [
+        "Attendance: You must attend at least 80% of classes. Below this, you may be barred from final exams (FX grade)."
+      ]
+    },
+    {
+      "tag": "university_dates",
+      "patterns": [
+        "entrance and exit date",
+        "university opening date",
+        "semester dates",
+        "when does school start",
+        "when does school end",
+        "university calendar",
+        "start date",
+        "end date",
+        "semester cycle"
+      ],
+      "responses": [
+        "Calendar: Semester Entrance: Sept 15. Semester Exit: July 10. (Subject to change by Registrar)"
+      ]
+    },
+    {
+      "tag": "exam_period",
+      "patterns": [
+        "when are exams",
+        "midterm schedule",
+        "final exam period",
+        "exam dates",
+        "date of exams",
+        "exam season",
+        "when do we take finals",
+        "midterm timing",
+        "exam schedule info"
+      ],
+      "responses": [
+        "Periods: Midterms: Week 8. Finals: Week 16. Check your personal timetable for exact slots."
+      ]
+    },
+    {
+      "tag": "computing_college_depts",
+      "patterns": [
+        "computing college departments",
+        "available computing majors",
+        "what departments are in computing",
+        "computing college list",
+        "faculties in computing",
+        "computing majors available",
+        "list departments"
+      ],
+      "responses": [
+        "Computing College Departments: 1. CS, 2. IT, 3. IS, 4. SE, 5. DS. Each has a specific focus."
+      ]
+    },
+    {
+      "tag": "dept_definition_it",
+      "patterns": [
+        "what is IT department",
+        "define IT",
+        "about information technology",
+        "it major definition",
+        "what do IT students study",
+        "purpose of IT dept",
+        "explain information technology"
+      ],
+      "responses": [
+        "IT (Information Technology) focuses on managing computer systems and networks for organizations. Use of tech to solve problems."
+      ]
+    },
+    {
+      "tag": "dept_definition_is",
+      "patterns": [
+        "what is IS department",
+        "define IS",
+        "about information systems",
+        "is major definition",
+        "what do IS students study",
+        "purpose of IS dept",
+        "explain information systems"
+      ],
+      "responses": [
+        "IS (Information Systems) bridges business and tech to help organizations manage information. Logic and business workflows."
+      ]
+    },
+    {
+      "tag": "dept_definition_ds",
+      "patterns": [
+        "what is data science",
+        "define DS",
+        "about data science dept",
+        "ds major definition",
+        "what do data science students do",
+        "purpose of DS dept",
+        "explain data science"
+      ],
+      "responses": [
+        "DS (Data Science) uses data and algorithms to extract insights and make predictions. Statistics + Programming."
+      ]
+    },
+    {
+      "tag": "dept_definition_cs",
+      "patterns": [
+        "what is computer science",
+        "define CS",
+        "about computer science dept",
+        "cs major definition",
+        "what do computer scientists do",
+        "purpose of CS dept",
+        "explain computer science"
+      ],
+      "responses": [
+        "CS (Computer Science) studies software, algorithms, and the theory of computation. Foundation of computing."
+      ]
+    },
+    {
+      "tag": "dept_definition_se",
+      "patterns": [
+        "what is software engineering",
+        "define SE",
+        "about software engineering dept",
+        "se major definition",
+        "what do software engineers do",
+        "purpose of SE dept",
+        "explain software engineering"
+      ],
+      "responses": [
+        "SE (Software Engineering) applies engineering principles to design and build complex software. Lifecycle management."
+      ]
+    },
+    {
+      "tag": "exam_policy",
+      "patterns": [
+        "exam policy",
+        "cheating policy",
+        "exam requirements",
+        "cheating in exams",
+        "exam regulations",
+        "what is not allowed in exams",
+        "exam id card",
+        "policy for testing"
+      ],
+      "responses": [
+        "Policy: IDs are mandatory. Cheating leads to suspension. Electronics are strictly forbidden. No talking."
+      ]
+    },
+    {
+      "tag": "withdrawal_rule",
+      "patterns": [
+        "withdrawal rule",
+        "dropping out",
+        "semester withdrawal",
+        "how to withdraw",
+        "suspend studies",
+        "leave university temporarily",
+        "withdraw from class",
+        "withdrawal process",
+        "emergency withdrawal",
+        "medical withdrawal",
+        "voluntary withdrawal info",
+        "official withdrawal steps"
+      ],
+      "responses": [
+        "**University Withdrawal Information:**\nStudents may request to withdraw from their studies for personal, medical, or emergency reasons. \n\n**Key Rules:**\n1. **Deadline:** Withdrawal requests are accepted up to 2 weeks before the start of final exams.\n2. **Approval:** Requires formal approval from the Department Head and the Dean.\n3. **Clearance:** You must complete the clearance process (Library, Finance, Dorm, etc.) to avoid future penalties.\n4. **Readmission:** Withdrawing students must follow the readmission policy if they wish to return in a future semester.\n\n\ud83d\udccc Visit the **Registrar Office** to collect the official withdrawal form."
+      ]
+    },
+    {
+      "tag": "library_time",
+      "patterns": [
+        "library time",
+        "library opening hours",
+        "when is library open",
+        "closing time of library",
+        "library schedule",
+        "working hours of library",
+        "is library open today"
+      ],
+      "responses": [
+        "Library Hours: Weekdays (8 AM - 10 PM). Weekends (9 AM - 6 PM). Closed on holidays."
+      ]
+    },
+    {
+      "tag": "my_gpa",
+      "patterns": [
+        "check my gpa",
+        "what is my gpa",
+        "my gpa result",
+        "show gpa",
+        "what is my current grade point",
+        "tell me my gpa"
+      ],
+      "responses": [
+        "**YOUR PERSONAL GPA INFORMATION**"
+      ]
+    },
+    {
+      "tag": "my_courses",
+      "patterns": [
+        "my courses",
+        "next semester courses",
+        "assigned courses for next semester",
+        "view my course assignment",
+        "show my subjects",
+        "my registered courses list",
+        "registered subjects",
+        "next semester subjects",
+        "what subjects am i assigned",
+        "show my assigned courses",
+        "what courses am i taking",
+        "assigned courses for this semester"
+      ],
+      "responses": [
+        "**YOUR PERSONAL REGISTERED COURSES**"
+      ]
+    },
+    {
+      "tag": "my_exam_schedule",
+      "patterns": [
+        "where is my exam",
+        "my exam schedule",
+        "IT final exam schedule",
+        "information technology final exam",
+        "when is my next exam",
+        "information technology mid exam schedule",
+        "show me my exam dates",
+        "my test dates",
+        "show me IT mid exam dates",
+        "final exam for IT students",
+        "exam schedule for information technology",
+        "information technology exam timetable",
+        "personal exam timetable",
+        "midterm exam for IT"
+      ],
+      "responses": [
+        "**YOUR PERSONAL EXAM SCHEDULE**"
+      ]
+    },
+    {
+      "tag": "course_assignment_method",
+      "patterns": [
+        "how are courses assigned",
+        "course assignment method",
+        "process of course registration",
+        "steps to get assigned courses",
+        "registration procedure",
+        "how to get subjects assigned",
+        "current semester assignment method",
+        "next semester assignment method"
+      ],
+      "responses": [
+        "Course Assignment Method:\n1. Current Semester: Courses are automatically assigned based on your department and year after fee clearance. You can view them in the portal.\n2. Next Semester: Pre-registration is required. The system prepares your course list based on your academic path and prerequisite completion. Official assignment happens during the registration week."
+      ]
+    },
+    {
+      "tag": "admission_requirements",
+      "patterns": [
+        "admission requirements",
+        "how can I join the university",
+        "requirements for admission",
+        "what documents needed for admission",
+        "new student registration requirement",
+        "criteria to join university"
+      ],
+      "responses": [
+        "Admission Requirements:\n1. High school transcript\n2. National exam result\n3. Copy of ID / Passport\n4. Birth certificate\n5. Filled admission form\n\n\ud83d\udccc Submit all documents to the Registrar Office."
+      ]
+    },
+    {
+      "tag": "tuition_fee_info",
+      "patterns": [
+        "tuition fee",
+        "how much is school fee",
+        "payment amount",
+        "university fee details",
+        "yearly tuition fee",
+        "how much do we pay"
+      ],
+      "responses": [
+        "Tuition Fee Information:\nFees vary based on program and study type (regular, extension, distance).\nPayments must be made through the university-approved bank and receipt submitted to Finance Office."
+      ]
+    },
+    {
+      "tag": "scholarship_info",
+      "patterns": [
+        "scholarship",
+        "financial aid",
+        "student support fund",
+        "scholarship eligibility",
+        "can I get scholarship",
+        "fee support"
+      ],
+      "responses": [
+        "Scholarships:\nAvailable for top academic performers and financial-need students.\nApplications are submitted to Student Affairs & Scholarship Office with supporting documents."
+      ]
+    },
+    {
+      "tag": "student_portal_help",
+      "patterns": [
+        "student portal problem",
+        "can't login to portal",
+        "portal help",
+        "reset portal password",
+        "student account login issue"
+      ],
+      "responses": [
+        "Portal Support:\nVisit ICT Help Desk or send a support request with your ID number.\nYou may need student card + full name to reset your account."
+      ]
+    },
+    {
+      "tag": "wifi_access",
+      "patterns": [
+        "wifi password",
+        "campus wifi access",
+        "internet connection",
+        "how to connect to wifi",
+        "wifi login"
+      ],
+      "responses": [
+        "Campus Wi-Fi Access:\nLog in using your Student ID username.\nIf you face issues, contact ICT Network Office with your device MAC address."
+      ]
+    },
+    {
+      "tag": "lms_platform",
+      "patterns": [
+        "learning platform",
+        "e learning system",
+        "moodle access",
+        "online class portal",
+        "lms login",
+        "how to access e learning"
+      ],
+      "responses": [
+        "Learning Management System (LMS):\nUsed for submitting assignments, quizzes, and class materials.\nCredentials are the same as your student portal unless otherwise assigned."
+      ]
+    },
+    {
+      "tag": "internship_requirement",
+      "patterns": [
+        "internship requirement",
+        "how to apply for internship",
+        "industrial attachment",
+        "internship letter",
+        "company internship application"
+      ],
+      "responses": [
+        "Internship Requirements:\n1. Internship request letter from department\n2. Minimum CGPA requirement\n3. Completed prerequisite courses\nSubmit the request to Internship Coordinator."
+      ]
+    },
+    {
+      "tag": "graduation_criteria",
+      "patterns": [
+        "graduation requirement",
+        "when can I graduate",
+        "requirements for graduation",
+        "cgpa to graduate",
+        "graduation eligibility"
+      ],
+      "responses": [
+        "Graduation Criteria:\n\u2714 All courses completed\n\u2714 No outstanding fees or clearance issues\n\u2714 Minimum CGPA requirement\n\u2714 Senior project / thesis completed"
+      ]
+    },
+    {
+      "tag": "clearance_process",
+      "patterns": [
+        "clearance process",
+        "how to get clearance",
+        "student clearance steps",
+        "clearance office",
+        "exit clearance"
+      ],
+      "responses": [
+        "Clearance Process:\n1. Library clearance\n2. Department clearance\n3. Finance & dorm clearance\n4. Registrar final approval\nSubmit form through the Clearance Portal."
+      ]
+    },
+    {
+      "tag": "transcript_request",
+      "patterns": [
+        "how to get transcript",
+        "official transcript",
+        "request academic transcript",
+        "where to collect transcript",
+        "transcript office"
+      ],
+      "responses": [
+        "Transcript Request:\nApply at Registrar Office or Student Portal.\nProcessing time depends on request type (official / student copy)."
+      ]
+    },
+    {
+      "tag": "medical_center",
+      "patterns": [
+        "university clinic",
+        "health center",
+        "medical service",
+        "where is campus clinic",
+        "can I get medical treatment"
+      ],
+      "responses": [
+        "Student Medical Services:\nPrimary medical care is available at the University Health Center during working hours.\nEmergency referrals are provided when necessary."
+      ]
+    },
+    {
+      "tag": "student_counseling",
+      "patterns": [
+        "counseling service",
+        "i feel stressed",
+        "mental health support",
+        "student counseling center",
+        "where can I talk to counselor"
+      ],
+      "responses": [
+        "Counseling & Guidance Services:\nAvailable for academic stress, personal issues, and adaptation challenges.\nVisit Student Affairs Counseling Office."
+      ]
+    },
+    {
+      "tag": "clubs_and_associations",
+      "patterns": [
+        "student clubs",
+        "join university club",
+        "student associations",
+        "extra activities",
+        "clubs on campus"
+      ],
+      "responses": [
+        "Student Clubs & Associations:\nYou can join academic clubs, tech clubs, sport clubs, community service groups, and innovation clubs.\nRegistration is handled by Student Union Office."
+      ]
+    },
+    {
+      "tag": "lab_safety_rules",
+      "patterns": [
+        "lab rules",
+        "computer lab policy",
+        "lab safety",
+        "lab conduct",
+        "rules in laboratory"
+      ],
+      "responses": [
+        "Laboratory Rules:\n1. No food or drinks\n2. Do not install unauthorized software\n3. Save files to personal storage\n4. Follow lab technician instructions"
+      ]
+    },
+    {
+      "tag": "lost_and_found",
+      "patterns": [
+        "lost my id",
+        "lost something",
+        "lost and found office",
+        "where to report lost items"
+      ],
+      "responses": [
+        "Lost & Found:\nReport missing items to the Security Office.\nFor lost student ID, process replacement at Registrar Office."
+      ]
+    },
+    {
+      "tag": "plagiarism_policy",
+      "patterns": [
+        "plagiarism rule",
+        "academic honesty",
+        "copying assignment",
+        "cheating in coursework",
+        "plagiarism punishment"
+      ],
+      "responses": [
+        "Plagiarism Policy:\nCopying or submitting unoriginal work is strictly prohibited.\nViolations may result in grade penalty, suspension, or dismissal."
+      ]
+    },
+    {
+      "tag": "staff_office_hours",
+      "patterns": [
+        "lecturer office hours",
+        "when can I meet instructor",
+        "advisor appointment",
+        "meet my teacher"
+      ],
+      "responses": [
+        "Office Hours:\nEach instructor posts consultation hours on the department notice board or LMS.\nContact your academic advisor for appointments."
+      ]
+    },
+    {
+      "tag": "location_registrar",
+      "patterns": [
+        "where is the registrar office",
+        "how can I find the registrar",
+        "registrar location",
+        "where to submit admission documents",
+        "registrar office place"
+      ],
+      "responses": [
+        "The **Registrar Office** is located in **Block B, Ground Floor**. It handles admissions, transcripts, and student records."
+      ]
+    },
+    {
+      "tag": "location_finance",
+      "patterns": [
+        "where is the finance office",
+        "how to find finance department",
+        "where to pay fees",
+        "location of the cashier",
+        "finance office place"
+      ],
+      "responses": [
+        "The **Finance Office** (Cashier) is located in **Block A, 1st Floor**. You can submit your bank receipts there for clearance."
+      ]
+    },
+    {
+      "tag": "location_ict",
+      "patterns": [
+        "where is the ICT center",
+        "how to find computer lab",
+        "ICT help desk location",
+        "where is the network office",
+        "ICT building"
+      ],
+      "responses": [
+        "The **ICT Center** is in **Block C, Level 3**. Visit the help desk there for Wi-Fi and portal issues."
+      ]
+    },
+    {
+      "tag": "location_library",
+      "patterns": [
+        "where is the library",
+        "how do I get to the library",
+        "where can I find books",
+        "library location",
+        "main library building"
+      ],
+      "responses": [
+        "The **Main Library** is the large building situated directly opposite the **Student Union building** and the main campus plaza."
+      ]
+    },
+    {
+      "tag": "location_clinic",
+      "patterns": [
+        "where is the health center",
+        "how to find the clinic",
+        "university medical center location",
+        "where to go if I am sick",
+        "campus clinic place"
+      ],
+      "responses": [
+        "The **University Health Center** (Clinic) is located near the **Main Gate**, next to the campus pharmacy."
+      ]
+    },
+    {
+      "tag": "location_cafeteria",
+      "patterns": [
+        "where is the cafeteria",
+        "how to find the dining hall",
+        "cafe location",
+        "where can I eat",
+        "student cafe building"
+      ],
+      "responses": [
+        "The **Main Student Cafeteria** is located on the **West side of the campus**, close to the Student Dormitory area."
+      ]
+    },
+    {
+      "tag": "disability_support",
+      "patterns": [
+        "disability support",
+        "special needs assistance",
+        "services for disabled students",
+        "accessibility support",
+        "special requirements",
+        "accommodations for disabilities",
+        "where to get disability help",
+        "support for visually impaired",
+        "support for hearing impaired",
+        "learning disability support"
+      ],
+      "responses": [
+        "**Disability & Special Needs Support:**\nOur university is committed to inclusive education. Students with special needs can access support through the **Office of Special Needs & Disability Services** located in **Block D, Ground Floor**.\n\nServices provided include:\n1. Assistive technology & accessible materials.\n2. Exam accommodations (extended time, Braille, etc.).\n3. Physical accessibility assistance.\n4. Specialized counseling and guidance."
+      ]
+    }
+  ]
+}
